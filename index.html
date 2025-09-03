@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Register/Login (Supabase - Plaintext)</title>
+  <style>
+    body { font-family: sans-serif; background:#0b1020; color:#e7ecff;
+           display:flex; justify-content:center; align-items:center; height:100vh; }
+    .card { background:#121936; padding:20px; border-radius:10px; width:300px; }
+    input { width:100%; margin:6px 0; padding:10px; border-radius:6px;
+            border:1px solid #33407a; background:#0f1533; color:#fff; }
+    button { width:100%; padding:10px; margin-top:10px; border:none; border-radius:6px;
+             background:#6ea8ff; color:#000; font-weight:bold; cursor:pointer; }
+    .status { margin-top:10px; font-size:14px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Register</h2>
+    <input id="username" placeholder="Username" />
+    <input id="password" type="password" placeholder="Password" />
+    <button onclick="register()">Register</button>
+    <p class="status" id="status"></p>
+    <hr/>
+    <h2>Login</h2>
+    <input id="loginUsername" placeholder="Username" />
+    <input id="loginPassword" type="password" placeholder="Password" />
+    <button onclick="login()">Login</button>
+    <p class="status" id="loginStatus"></p>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
